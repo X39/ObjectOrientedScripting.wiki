@@ -1,1 +1,0 @@
-The standard library is shipped with each OOS release and kept up to date. It contains various objects that are used on a constant base. They can be included into your current file using the #include command.
