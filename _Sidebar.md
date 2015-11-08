@@ -1,5 +1,5 @@
 * [[Frequently Asked Questions|Home]]
-* StdLibrary
+* [[StdLibrary|StdLibrary]]
  * [[::std::array|std_array]]
  * [[::std::config|std_config]]
  * [[::std::context|std_context]]
